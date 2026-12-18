@@ -178,7 +178,7 @@ const CATALOG_DATA = [
       { name: "ធ្មេញអ៊ីណុក Inox", price: "$80.00" },
       { name: "ធ្មេញសេរ៉ាមិច Ceramic Crown", price: "$110.00" },
       { name: "ធ្មេញហ្វ្រីនីកែល Ceramic Free Nickel", price: "$150.00" },
-      { name: "ធ្មេញទីតានីនៀម Titanium Crown", price: "$180.00" },
+      { name: "ធ្មេញទីតាញ៉ូម Titanium Crown", price: "$180.00" },
       { name: "ធ្មេញហ្ស៊ីកូនៀម Zirconium crown", price: "$310.00" },
       { name: "ធ្មេញហ្ស៊ីកូនៀមពេញ Full Zirconium", price: "$400.00" },
     ],
