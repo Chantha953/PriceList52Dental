@@ -178,9 +178,9 @@ const CATALOG_DATA = [
       { name: "ធ្មេញអ៊ីណុក Inox", price: "$80.00" },
       { name: "ធ្មេញសេរ៉ាមិច Ceramic Crown", price: "$110.00" },
       { name: "ធ្មេញហ្វ្រីនីកែល Ceramic Free Nickel", price: "$150.00" },
-      { name: "ធ្មេញទីតានីញ៉ូម Titanium Crown", price: "$180.00" },
-      { name: "ធ្មេញហ្ស៊ីកូញ៉ូម Zirconium crown", price: "$310.00" },
-      { name: "ធ្មេញហ្ស៊ីកូញ៉ូមពេញ Full Zirconium", price: "$400.00" },
+      { name: "ធ្មេញទីតានីនៀម Titanium Crown", price: "$180.00" },
+      { name: "ធ្មេញហ្ស៊ីកូនៀម Zirconium crown", price: "$310.00" },
+      { name: "ធ្មេញហ្ស៊ីកូនៀមពេញ Full Zirconium", price: "$400.00" },
     ],
   },
   {
@@ -199,7 +199,7 @@ const CATALOG_DATA = [
       },
       { name: "បង្គោលធ្មេញលោហៈ Post Core Metal", price: "$10.00" },
       { name: "បង្គោលធ្មេញហ្វ្រីនីកែល Post Core Nickel Free", price: "$25.00" },
-      { name: "បង្គោលធ្មេញហ្ស៊ីកូញ៉ូម Post Core Zirconium", price: "$80.00" },
+      { name: "បង្គោលធ្មេញហ្ស៊ីកូនៀម Post Core Zirconium", price: "$80.00" },
     ],
   },
   {
@@ -259,15 +259,15 @@ const CATALOG_DATA = [
     image: "17.png",
     items: [
       {
-        name: "ធ្មេញទីតានីញ៉ូមលើ Implant (Titanium Crown on implant)",
+        name: "ធ្មេញទីតានីនៀមលើ Implant (Titanium Crown on implant)",
         price: "$300.00",
       },
       {
-        name: "ធ្មេញហ្ស៊ីកូញ៉ូមលើ Implant (Zirconium crown on implant)",
+        name: "ធ្មេញហ្ស៊ីកូនៀមលើ Implant (Zirconium crown on implant)",
         price: "$700.00",
       },
       {
-        name: "ធ្មេញហ្ស៊ីកូញ៉ូមពេញលើ Implant (Full Zirconium crown on implant)",
+        name: "ធ្មេញហ្ស៊ីកូនៀមពេញលើ Implant (Full Zirconium crown on implant)",
         price: "$700.00",
       },
       {
