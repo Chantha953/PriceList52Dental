@@ -1,0 +1,232 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Battambang", system-ui;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  overscroll-behavior: none;
+}
+
+body {
+  background-color: #333333c4;
+  overflow: hidden;
+  -webkit-text-size-adjust: 100%;
+}
+
+.book-wrapper {
+  width: 100%;
+  height: 100dvh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: clamp(10px, 1.8vw, 24px) clamp(18px, 3.5vw, 44px);
+  overflow: hidden;
+}
+
+
+.book-container {
+  width: 100%;
+  height: 100%;
+  max-width: min(1680px, 99vw);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+
+
+.flip-book {
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.4);
+  touch-action: manipulation;
+}
+
+/* Base Page Styling */
+.page {
+  padding: clamp(6px, 1.2vw, 14px);
+  background-color: #fff;
+  overflow: hidden;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.page-content {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  border: 1px solid #eaeaea;
+  padding: clamp(10px, 1.5vw, 16px);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Covers */
+.page-cover {
+  background-color: #0081c9 !important;
+  color: white;
+}
+
+.header-cover-style {
+  border: 2px solid white;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 15px;
+}
+
+.logo {
+  width: clamp(90px, 15vw, 150px);
+  filter: brightness(0) invert(1);
+}
+
+.page-content h2 {
+  font-family: "Moul";
+  font-weight: normal;
+  font-size: clamp(1.2rem, 2.2vw, 2rem);
+  line-height: 1.4;
+}
+
+.page-content h1 {
+  font-size: clamp(1.2rem, 2.2vw, 2rem);
+}
+
+.catalog-title {
+  border: 1px solid white;
+  color: white;
+  padding: 6px 20px;
+  font-weight: bold;
+  border-radius: 4px;
+  font-size: clamp(0.9rem, 1.3vw, 1.2rem);
+}
+
+.footer-bar {
+  background: white;
+  border-radius: 2px;
+}
+
+.line-thick {
+  width: 120px;
+  height: 4px;
+}
+
+.line-thin {
+  width: 70px;
+  height: 2px;
+}
+
+/* Content Pages */
+.section-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+  flex-shrink: 0;
+}
+
+.section-header h3 {
+  background-color: #0081c9;
+  color: white;
+  padding: 6px 12px;
+  font-size: clamp(0.88rem, 1.25vw, 1.1rem);
+  line-height: 1.35;
+  flex-grow: 1;
+  border-radius: 2px;
+}
+
+.price-list {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  padding-right: 4px;
+}
+
+.price-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  border-bottom: 1px dashed #ccc;
+  font-size: clamp(0.82rem, 1.15vw, 1rem);
+  line-height: 1.35;
+  padding: clamp(6px, 0.9vh, 10px) 0;
+}
+
+.item-name {
+  flex: 1 1 auto;
+}
+
+.item-price {
+  color: #0081c9;
+  font-weight: bold;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.section-image {
+  width: 100%;
+  flex: 1 1 clamp(180px, 38%, 380px);
+  min-height: 170px;
+  margin-top: 10px;
+  border: 2px solid #0081c9;
+  border-radius: 4px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: white;
+  overflow: hidden;
+}
+
+.section-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.page-footer-number {
+  text-align: center;
+  font-size: 0.8rem;
+  color: #777;
+  padding-top: 6px;
+  flex-shrink: 0;
+}
+
+/* iPad Landscape (1024px - 1366px) */
+@media (min-width: 901px) and (max-width: 1366px) and (pointer: coarse) {
+  .book-wrapper {
+    padding: 12px 16px;
+  }
+
+  .section-image {
+    flex: 1 1 clamp(190px, 38%, 360px);
+    min-height: 170px;
+  }
+}
+
+/* iPad Portrait & Tablets */
+@media (max-width: 900px) and (orientation: portrait) {
+  .book-wrapper {
+    padding: 10px;
+  }
+
+  .section-image {
+    flex: 1 1 clamp(180px, 36%, 340px);
+    min-height: 160px;
+  }
+}
+
+/* Small screens / phones */
+@media (max-width: 600px) {
+  .book-wrapper {
+    padding: 6px;
+  }
+
+  .section-image {
+    flex: 1 1 clamp(140px, 32%, 240px);
+    min-height: 130px;
+  }
+}
