@@ -259,7 +259,7 @@ const CATALOG_DATA = [
     image: "17.png",
     items: [
       {
-        name: "ធ្មេញទីតានីនៀមលើ Implant (Titanium Crown on implant)",
+        name: "ធ្មេញទីតាញ៉ូមលើ Implant (Titanium Crown on implant)",
         price: "$300.00",
       },
       {
